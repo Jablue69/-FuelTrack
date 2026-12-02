@@ -8,8 +8,6 @@
 # 2. Project Description
 
 FuelTrack is a Java-based fuel consumption monitoring and management system (package `fueltrack`). 
-- **Graphical version** (`GuiMain.java`): a Swing window with tabs, a records table, and an add-record form.
-
 It allows users to record each fuel-up with input validation and automatically computes fuel efficiency (km/L), cost per kilometer, and price per liter for every trip.
 
 The system also generates reports with totals and averages, compares fuel types and gas stations, and summarizes distance, fuel, and cost per month. All records are stored in a CSV file (`fuel_data.csv`) so data is kept between uses, aiming to make fuel expense tracking more accurate, organized, and accessible.
@@ -42,7 +40,7 @@ Fuel is a major recurring expense, and knowing the real cost and efficiency help
 
 ### General Objective
 
-To develop a Java-based application that records a vehicle's fuel usage and automatically computes its fuel efficiency and costs, so users can monitor and manage their fuel consumption.
+To develop a Java- console based that records a vehicle's fuel usage and automatically computes its fuel efficiency and costs, so users can monitor and manage their fuel consumption.
 
 ### Specific Objectives
 
@@ -51,8 +49,7 @@ To develop a Java-based application that records a vehicle's fuel usage and auto
 3. Generate a report with totals and averages, and compare fuel types and stations.
 4. Summarize distance, fuel, and cost per month.
 5. Store the records in a CSV file so the data is kept between uses, and let users delete records they no longer need.
-6. Provide both a console menu and a graphical window (Swing) that use the same records and reports.
-7. Apply object-oriented programming concepts in the design of the system.
+6. Apply object-oriented programming concepts in the design of the system.
 
 ---
 
@@ -67,15 +64,16 @@ To develop a Java-based application that records a vehicle's fuel usage and auto
 
 # 6. Main Features
 
-| Feature | Console Version | Graphical Version |
+| Feature | Console|
 | --- | --- | --- |
-| **Add Fuel Record**: enter the date, distance, fuel used, cost, fuel type, and station. Input is validated and saved automatically to `fuel_data.csv`. | Menu option 1 | **Records** tab, "Add Record" form (fuel type and station are drop-downs, and you can also type your own) |
+| **Add Fuel Record**: enter the date, distance, fuel used, cost, fuel type, and station. Input is validated and saved automatically to `fuel_data.csv`. | 
+option 1 | **Records** tab, "Add Record" form (fuel type and station are drop-downs, and you can also type your own) |
 | **View Records**: show all records in date order. | Menu option 2 | **Records** tab, table (with a km/L column) |
 | **Delete Records**: delete one record, a range, or several records after confirmation. | Menu option 7 (`3`, `1-3`, `1,3,6`, or `all`) | Select rows in the table (Ctrl/Shift+click, Ctrl+A for all), then **Delete Selected** |
-| **Efficiency Calculation**: show km/L, cost per kilometer, and price per liter for every trip. | Menu option 3 | **Efficiency** tab |
-| **Fuel Report**: show total distance, fuel, and cost, average efficiency, and a comparison by fuel type and station (lowest price per liter and best km/L). | Menu option 4 | **Report** tab |
-| **Monthly Summary**: group records by month and show trips, distance, fuel, cost, and km/L, with the most and least expensive months. | Menu option 5 | **Monthly Summary** tab |
-| **Load Sample Data**: add six sample records for testing. | Menu option 6 | **Load Sample Data** button |
+| **Efficiency Calculation**: show km/L, cost per kilometer, and price per liter for every trip. | Menu option 3 |
+| **Fuel Report**: show total distance, fuel, and cost, average efficiency, and a comparison by fuel type and station (lowest price per liter and best km/L). | Menu option 4 | 
+| **Monthly Summary**: group records by month and show trips, distance, fuel, cost, and km/L, with the most and least expensive months. | Menu option 5 | 
+| **Load Sample Data**: add six sample records for testing. | Menu option 6 | 
 
 
 
