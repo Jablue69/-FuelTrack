@@ -129,7 +129,7 @@ Other highlights:
 | **Exception Handling** | `InvalidRecordException`, try/catch in `ConsoleInput`, `FuelRepository`, `SelectionParser`, `FuelGui` | The custom `InvalidRecordException` rejects invalid records, and try/catch handles bad numbers, bad dates, invalid menu choices, invalid selections, and file errors so the program does not crash. The GUI shows these errors in message dialogs. |
 | **Arrays / Data Handling** | `String[]`, `Report[]`, `ArrayList`, `TreeMap`, `TreeSet`, `fuel_data.csv` | `String[]` holds fuel types and stations, `Report[]` holds the reports, `ArrayList` stores the records, `TreeMap` and `TreeSet` handle grouping and selection, and data is saved in a CSV file. |
 
-## The 4 Pillars of OOP, with the Code
+## The 4 Pillars of OOP
 
 ### 1. Encapsulation
 
