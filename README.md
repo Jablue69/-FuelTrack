@@ -77,11 +77,7 @@ To develop a Java-based application that records a vehicle's fuel usage and auto
 | **Monthly Summary**: group records by month and show trips, distance, fuel, cost, and km/L, with the most and least expensive months. | Menu option 5 | **Monthly Summary** tab |
 | **Load Sample Data**: add six sample records for testing. | Menu option 6 | **Load Sample Data** button |
 
-Other highlights:
 
-- Invalid lines in the CSV file are skipped (and counted) instead of crashing the program.
-- The console and the graphical versions read and write the same `fuel_data.csv`.
-- `SelfTest.java` runs automatic checks on the program.
 
 ---
 
@@ -90,7 +86,6 @@ Other highlights:
 | Category | Technology |
 | --- | --- |
 | **Programming Language** | Java (Java 8 or newer) |
-| **User Interface** | Console menu (`Scanner`) and Java Swing (`JFrame`, `JTabbedPane`, `JTable`, `JTextArea`) |
 | **Data Storage** | CSV file (`fuel_data.csv`) |
 | **Collections & Grouping** | ArrayList, TreeMap, TreeSet, and arrays (`String[]`, `Report[]`) |
 | **Date Handling** | `java.time` (`LocalDate`, `YearMonth`) |
@@ -335,12 +330,8 @@ FuelTrack/
         |-- Main.java          console version
         |-- GuiMain.java       graphical version
         |-- SelfTest.java      automatic checker
-        |-- app/               FuelApp, ConsoleInput, SelectionParser
-        |-- data/              FuelRepository
-        |-- exception/         InvalidRecordException
-        |-- model/             FuelRecord, Stats
         |-- report/            Report, EfficiencyReport, SummaryReport, MonthlyReport
-        `-- gui/               FuelGui (the window)
+        
 ```
 
 ### Option A: Visual Studio Code
@@ -376,41 +367,24 @@ Replace `fueltrack.GuiMain` with:
 
 ### How to use
 
-**Graphical version**
-
-1. The window opens and loads the saved records from `fuel_data.csv`.
-2. In the **Records** tab, fill in the form (date, distance, fuel used, cost, fuel type, station) and click **Add Record** (or press Enter in the Cost box).
-3. To delete, select one or more rows in the table and click **Delete Selected**, then confirm.
-4. Open the **Efficiency**, **Report**, and **Monthly Summary** tabs to see the results. They update automatically.
-5. Click **Load Sample Data** to add six test records.
-
-**Console version**
-
 1. The program loads saved records from `fuel_data.csv` and opens the Main Menu (1. Add Record, 2. View Records, 3. Calculate Efficiency, 4. Generate Report, 5. Monthly Summary, 6. Load Sample Data, 7. Delete Record, 0. Exit).
 2. Select an operation (0-7), enter the required information, follow the validation prompts if needed, and return to the Main Menu or choose 0 to Exit.
 
 ### Data file
 
-Records are saved in `fuel_data.csv` in the folder you run the program from. The console and graphical versions use the same file, so run both from the `FuelTrack` folder if you want them to share the same data.
+Records are saved in `fuel_data.csv` in the folder you run the program from. 
 
-The graphical version needs a desktop screen. It will not work in online compilers.
 
 ---
 
 # 11. Sample Screenshots
 
+add record:
+<img width="923" height="319" alt="add record" src="https://github.com/user-attachments/assets/52b8161f-55bc-4188-ad06-22be66721e9e" />
 
-**Graphical Version: Records tab (add form, table, delete):**
+delete record:
+<img width="898" height="216" alt="delete record" src="https://github.com/user-attachments/assets/952b39ac-e412-4e61-8d7a-5e67a0e3d646" />
 
-<img width="1206" height="768" alt="{622C7486-1573-4E17-BF0F-B65856515A53}" src="https://github.com/user-attachments/assets/09c2c8d7-c505-43b4-ad5f-f8d763671c52" />
-<img width="1199" height="756" alt="{60249AEA-FA98-4528-BF4F-EA63A2290E73}" src="https://github.com/user-attachments/assets/5ea29fb7-240b-4822-919b-8f3ec000325b" />
-
-
-**Graphical Version: Efficiency, Report & Monthly Summary tabs:**
-
-<img width="1203" height="757" alt="{CF36F62F-8990-4E01-B5B5-4A06E9878936}" src="https://github.com/user-attachments/assets/12946c5c-4349-4962-95b8-0ddf791fd6f8" />
-<img width="1209" height="760" alt="{F166482F-81F8-40AC-B63E-85E2DA1D77D2}" src="https://github.com/user-attachments/assets/79ac606d-b122-4589-bc82-ac6a358c245f" />
-<img width="1204" height="771" alt="{833CAF18-94C7-46AB-90A8-87C3F3094F5B}" src="https://github.com/user-attachments/assets/86529bc9-3329-4d1b-82e1-ac1d540b3402" />
 
 
 ---
@@ -430,7 +404,7 @@ The graphical version needs a desktop screen. It will not work in online compile
 
 - Add support for editing existing fuel records.
 - Support multiple vehicles and profiles.
-- Add visual charts (for example, efficiency or monthly cost graphs) to the graphical version.
+- add a graphical user interface
 
 ---
 
