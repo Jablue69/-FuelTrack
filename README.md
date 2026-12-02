@@ -64,17 +64,15 @@ To develop a Java- console based that records a vehicle's fuel usage and automat
 
 # 6. Main Features
 
-| Feature | Console|
-| --- | --- | --- |
-| **Add Fuel Record**: enter the date, distance, fuel used, cost, fuel type, and station. Input is validated and saved automatically to `fuel_data.csv`. | 
-option 1 | **Records** tab, "Add Record" form (fuel type and station are drop-downs, and you can also type your own) |
-| **View Records**: show all records in date order. | Menu option 2 | **Records** tab, table (with a km/L column) |
-| **Delete Records**: delete one record, a range, or several records after confirmation. | Menu option 7 (`3`, `1-3`, `1,3,6`, or `all`) | Select rows in the table (Ctrl/Shift+click, Ctrl+A for all), then **Delete Selected** |
-| **Efficiency Calculation**: show km/L, cost per kilometer, and price per liter for every trip. | Menu option 3 |
-| **Fuel Report**: show total distance, fuel, and cost, average efficiency, and a comparison by fuel type and station (lowest price per liter and best km/L). | Menu option 4 | 
-| **Monthly Summary**: group records by month and show trips, distance, fuel, cost, and km/L, with the most and least expensive months. | Menu option 5 | 
-| **Load Sample Data**: add six sample records for testing. | Menu option 6 | 
-
+| Feature | How to use it (console menu) |
+| --- | --- |
+| **Add Fuel Record:** enter the date, distance, fuel used, cost, fuel type, and station. Input is validated and saved automatically to `fuel_data.csv`. | Menu option 1 |
+| **View Records:** show all records in date order. | Menu option 2 |
+| **Delete Records:** delete one record, a range, or several records after confirmation. | Menu option 7 (`3`, `1-3`, `1,3,6`, `1-3,5`, or `all`) |
+| **Efficiency Calculation:** show km/L, cost per kilometer, and price per liter for every trip. | Menu option 3 |
+| **Fuel Report:** show total distance, fuel, and cost, average efficiency, and a comparison by fuel type and station (lowest price per liter and best km/L). | Menu option 4 |
+| **Monthly Summary:** group records by month and show trips, distance, fuel, cost, and km/L, with the most and least expensive months. | Menu option 5 |
+| **Load Sample Data:** add six sample records for testing. | Menu option 6 |
 
 
 ---
