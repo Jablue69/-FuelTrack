@@ -2,7 +2,6 @@
 
 **FuelTrack: A Smart Fuel Consumption Monitoring and Management System**
 
-Monitoring fuel usage, computing efficiency, and managing expenses through an organized console and graphical (Swing) application.
 
 ---
 
