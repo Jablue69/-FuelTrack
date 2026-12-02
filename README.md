@@ -7,9 +7,7 @@
 
 # 2. Project Description
 
-FuelTrack is a Java-based fuel consumption monitoring and management system (package `fueltrack`). It comes in **two versions that share the same code and the same data file**:
-
-- **Console version** (`Main.java`): a text menu.
+FuelTrack is a Java-based fuel consumption monitoring and management system (package `fueltrack`). 
 - **Graphical version** (`GuiMain.java`): a Swing window with tabs, a records table, and an add-record form.
 
 It allows users to record each fuel-up with input validation and automatically computes fuel efficiency (km/L), cost per kilometer, and price per liter for every trip.
@@ -106,10 +104,10 @@ Other highlights:
 
 | Name | SR-Code | GitHub Username | Assigned Task/Role |
 | --- | --- | --- | --- |
-| **Dimaano, Carl** | 25-02223 | 25-02223 | _(add role)_ |
-| **Faderagao, Michelle** | 25-03698 | elleng24 | _(add role)_ |
-| **Godoy, Roderick Jr.** | 25-05347 | Rodzein | _(add role)_ |
-| **Maulion, John Jared** | 25-09602 | Jablue69 | _(add role)_ |
+| **Dimaano, Carl** | 25-02223 | 25-02223 | Design Programmer |
+| **Faderagao, Michelle** | 25-03698 | elleng24 | Documentation |
+| **Godoy, Roderick Jr.** | 25-05347 | Rodzein | Team Leader |
+| **Maulion, John Jared** | 25-09602 | Jablue69 | Lead Programmer |
 
 ---
 
@@ -401,29 +399,19 @@ The graphical version needs a desktop screen. It will not work in online compile
 
 # 11. Sample Screenshots
 
-**Main Menu & Menu Validation (console):**
-
-_[Add screenshot of the Main Menu and invalid choice prompt]_
-
-**Add Fuel Record & Input Validation (console):**
-
-_[Add screenshot of adding a record and date/input validation]_
-
-**View & Delete Records (console):**
-
-_[Add screenshot of viewing records and deleting by single, range, or list]_
-
-**Efficiency, Fuel Report & Monthly Summary (console):**
-
-_[Add screenshot of generated reports]_
 
 **Graphical Version: Records tab (add form, table, delete):**
 
-_[Add screenshot of the Records tab with the Add Record form and table]_
+<img width="1206" height="768" alt="{622C7486-1573-4E17-BF0F-B65856515A53}" src="https://github.com/user-attachments/assets/09c2c8d7-c505-43b4-ad5f-f8d763671c52" />
+<img width="1199" height="756" alt="{60249AEA-FA98-4528-BF4F-EA63A2290E73}" src="https://github.com/user-attachments/assets/5ea29fb7-240b-4822-919b-8f3ec000325b" />
+
 
 **Graphical Version: Efficiency, Report & Monthly Summary tabs:**
 
-_[Add screenshot of the report tabs]_
+<img width="1203" height="757" alt="{CF36F62F-8990-4E01-B5B5-4A06E9878936}" src="https://github.com/user-attachments/assets/12946c5c-4349-4962-95b8-0ddf791fd6f8" />
+<img width="1209" height="760" alt="{F166482F-81F8-40AC-B63E-85E2DA1D77D2}" src="https://github.com/user-attachments/assets/79ac606d-b122-4589-bc82-ac6a358c245f" />
+<img width="1204" height="771" alt="{833CAF18-94C7-46AB-90A8-87C3F3094F5B}" src="https://github.com/user-attachments/assets/86529bc9-3329-4d1b-82e1-ac1d540b3402" />
+
 
 ---
 
@@ -431,7 +419,7 @@ _[Add screenshot of the report tabs]_
 
 - Records can be added and deleted, but not edited.
 - Supports one vehicle only.
-- No charts or graphs (reports are shown as text, in the console and in the GUI).
+- No charts or graphs (reports are shown as text, in the GUI).
 - The graphical version needs a desktop screen and does not work in online compilers.
 - No live fuel prices from the internet.
 - No user accounts or login.
